@@ -24,5 +24,3 @@ Building an Android TV App controlled by AUB
 We are now working on the API and the CMS part of the project, once we have them done, we can link them to the app, and start testing it for real data.
 ### Challenges: 
 Both the API and the CMS are going to be web-based projects, so the current challenge is to learn web development using python.
-
-Last Updated: March the 22nd, 2020.

@@ -19,10 +19,10 @@
         ii.	The live streaming is expensive ($75/month ≡ $900/year)
 
 
-**6.	Add a main slider in the home page** <img src="https://img.shields.io/badge/Completed-09/03/20-green" /> 
 
 
-**7.	Integrate the YouTube API** <img src="https://img.shields.io/badge/Completed-12/03/20-green" /> 
+
+**6.	Integrate the YouTube API** <img src="https://img.shields.io/badge/Completed-12/03/20-green" /> 
 
         i.	Free streaming for live and recorded videos.
         ii.	No additional work would be needed concerning uploading the old videos.
@@ -31,7 +31,9 @@
 
 <img src="https://img.shields.io/badge/Warning-orange" /> We didn’t have the chance to test it on a real TV yet. 
 
-**8.	Displaying Images and Slideshows** <img src="https://img.shields.io/badge/Completed-13/03/20-green" /> 
+**7.	Displaying Images and Slideshows** <img src="https://img.shields.io/badge/Completed-13/03/20-green" /> 
+
+**8.	Working on a main slider in the home page** <img src="https://img.shields.io/badge/Process On Going-violet" /> 
 
 **9.	Working on the CMS and API** <img src="https://img.shields.io/badge/Process On Going-violet" /> 
 

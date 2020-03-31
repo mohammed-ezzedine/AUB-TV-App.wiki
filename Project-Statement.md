@@ -15,9 +15,10 @@ Building an Android TV App controlled by AUB
 
 ## Current state of the project:
 1. We have an Android TV app that worked on an actual device.
-2. We integrated YouTube API for streaming recorded and live videos saved from YouTube.
+2. We integrated YouTube Video Player for streaming recorded and live videos saved from YouTube.
 3. We have Images working fine in the app.
 4. We have Slideshows working fine in the app.
+5. We have Calendar of Events working fine in the app.
 
 ## What’s coming next?
 

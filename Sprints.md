@@ -33,7 +33,7 @@
 
 **7.	Displaying Images and Slideshows** <img src="https://img.shields.io/badge/Completed-13/03/20-green" /> 
 
-**8.	Displaying Calendar of Events** <img src="https://img.shields.io/badge/Completed-13/03/30-green" /> 
+**8.	Displaying Calendar of Events** <img src="https://img.shields.io/badge/Completed-30/03/20-green" /> 
 
 **9.	Working on a main slider in the home page** <img src="https://img.shields.io/badge/Process On Going-violet" /> 
 
